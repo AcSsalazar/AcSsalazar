@@ -1,10 +1,10 @@
-# Hey there 👾, I'm Andrés Salazar!
+<h2 align=center> 👾 Hey there , I'm Andrés Salazar 👾 </h2>
 
-### Electronics Engineer · Data Scientist · Full-Stack Developer
+<h3 align="center">
+Electronics Engineer · Data Scientist · Full-Stack Developer
 
-<p align="center">
 <hr size="1px" color="black" />
-</p>
+</h3>
 
 I’m an Electronic Engineer specialized in Artificial Intelligence & Data Science, passionate about building scalable AI systems and full-stack applications that solve real-world problems.
 
@@ -121,7 +121,7 @@ A geotechnical engineering platform designed to automate critical foundation cal
 </p>
 
 ---
----
+
 Like My Work? 
 <p>
 You can support my work on Patreon or with the <b>Sponsor</b> button on my repositories :)
@@ -149,13 +149,15 @@ You can support my work on Patreon or with the <b>Sponsor</b> button on my repos
 ---
 ##  GitHub Stats
 
-  <summary><b> GitHub Streaks</b></summary>
+<summary><b>Streaks</b></summary>
 
-  <br />
+<br />
 
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=AcSsalazar&&theme=blueberry&hide_border=true&mode=weekly" />
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=AcSsalazar&&theme=blueberry&hide_border=true&mode=weekly" />  
+<summary><b> Contributions </b></summary>
+<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AcSsalazar&theme=blueberry"/>
 
-
+---
 ## Toolkit
 
 * OS: Linux & Windows
