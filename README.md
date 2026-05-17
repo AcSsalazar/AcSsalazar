@@ -18,6 +18,8 @@ I enjoy combining AI, software engineering and cloud infrastructure to create im
 
 [![Portfolio Badge](https://img.shields.io/badge/-Portfolio-000?style=flat\&logo=circuitverse\&logoColor=white)](https://acsalazar.com)
 
+[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9s-salazar-2650b9381/)
+
 [![GitHub Badge](https://img.shields.io/badge/-GitHub-181717?style=flat\&logo=github\&logoColor=white)](https://github.com/AcSsalazar)
 
 [![Email Badge](https://img.shields.io/badge/-Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)](mailto:acsalazar-19@hotmail.com)
