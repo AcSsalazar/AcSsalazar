@@ -1,4 +1,4 @@
-<h2 align=center> 👾 Hey there , I'm Andrés Salazar 👾 </h2>
+<h2 align=center>Hey there, I'm Andrew</h2>
 
 <h3 align="center">
 Electronics Engineer · Data Scientist · Full-Stack Developer
